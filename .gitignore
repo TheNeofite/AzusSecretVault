@@ -1,0 +1,11 @@
+bin/
+obj/
+dist/
+.vs/
+*.user
+PROJECT_HANDOFF.md
+build.ps1
+tools/
+README.md
+MODULE_INTEGRATION.md
+tests/

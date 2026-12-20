@@ -1,0 +1,211 @@
+[
+  {
+    "id": "housing-alert",
+    "featureName": "Housing Alert",
+    "pluginName": "Azu's Secret Vault",
+    "originalAuthor": "Neofite",
+    "repositoryUrl": null,
+    "reviewedVersion": "1.0.0.0",
+    "reviewedCommit": "first-party-2026-12-17",
+    "notes": "First-party module written for this plugin; no external source code was used. It reads the public PaissaDB API (https://paissadb.zhu.codes) that powers zhu.codes/paissa.",
+    "isFirstParty": true
+  },
+  {
+    "id": "reaction-ex",
+    "featureName": "ReActionEX",
+    "pluginName": "ReActionEx",
+    "originalAuthor": "Taurenkey",
+    "repositoryUrl": "https://github.com/Taurenkey/ReActionEX",
+    "reviewedVersion": "1.0.1.2",
+    "reviewedCommit": "63582cf780112539e03a893e4477950137407b10",
+    "notes": "Full ReActionEX plugin port as a Vault module with an /azu reaction command instead of /reaction, a one-time import of ReActionEx.json, and suspension while the original plugin is loaded. All feature modules are ported (Action Stacks, auto face target, Decombos, auto cast cancel/dismount/target, focus/refocus target, camera-relative actions, frame alignment, spell auto-attacks, queue more/adjustments, macro queue, turbo hotbars, player names in commands, ground-target helpers, fractionality, unassignable actions) on a shared UseAction pipeline. ECommons and the Hypostasis framework are replaced by Vault services and ClientStructs.",
+    "isFirstParty": false
+  },
+  {
+    "id": "bundle-of-tweaks",
+    "featureName": "Bundle of Tweaks",
+    "pluginName": "Automaton",
+    "originalAuthor": "Jaksuhn",
+    "repositoryUrl": "https://github.com/Jaksuhn/ffxiv-bundleoftweaks",
+    "reviewedVersion": "0.0",
+    "reviewedCommit": "2ab8e3d630acbef87fa91baeb7140c5f32176d09",
+    "notes": "Vault Tweaks adaptation of seven Bundle of Tweaks options (Anti-AFK, Auto Merge, Faster NPC Repair All, Retrieve All Materia, Sniper no Sniping, Timezone Translator, Wondrous Tails Click To Open) with independent switches, a one-time best-effort import of the original ezAutomaton.yaml, an /azu bundle command, and suspension while the original Automaton plugin is loaded. The clib helper library and the upstream task framework are replaced by Vault services and small frame loops; the TimeZoneNames package is replaced by an offset-based local time zone label.",
+    "isFirstParty": false
+  },
+  {
+    "id": "fate-toolkit",
+    "featureName": "Fate Tool Kit (Date With Destiny)",
+    "pluginName": "Automaton",
+    "originalAuthor": "Jaksuhn",
+    "repositoryUrl": "https://github.com/Jaksuhn/ffxiv-bundleoftweaks",
+    "reviewedVersion": "0.0",
+    "reviewedCommit": "2ab8e3d630acbef87fa91baeb7140c5f32176d09",
+    "notes": "Vault module port of CBT's Fate Tool Kit (Date With Destiny): FATE tracker window, filters, sort order, blacklist, grind-mode selection, the relic zone-item grind modes and BossMod obstacle-map generation. The automation can run on the module's own frame loop or on the bundled clib task engine (https://github.com/Jaksuhn/clib, commit ad7905a86042cf79583aba5123504ca9ffd24f0e), and optionally uses vnavmesh, BossMod and Lifestream IPC. The Yokai grind mode is not ported. /azu fate replaces /dwd and /vfate.",
+    "isFirstParty": false
+  },
+  {
+    "id": "xa-slave",
+    "featureName": "XA Slave",
+    "pluginName": "XASlave",
+    "originalAuthor": "xaio",
+    "repositoryUrl": "https://github.com/xa-io/XA-Slave",
+    "reviewedVersion": "0.0.0.78",
+    "reviewedCommit": "91b537f75def5849e0d11b1bfc5b3ba3c7bdfc70",
+    "notes": "Vault Tweaks adaptation of the locally enabled XA Slave helper features with independent switches, a one-time import of XASlave.json, an /azu xa command instead of /xa, and suspension while the original XA Slave plugin is loaded. Ported: popup cleaner, XA Peep (slim tracker without database history or targeter overlays), AutoRetainer ship bailout and startup recovery, skip cutscenes (hook set adapted from BoxuChan/Skippy without its telemetry, tester gating or party matching), and Doze & Sit Anywhere (adapted from SoyaX/DozeAnywhere). The XA FC chest extensions were added to the existing Pandora's Box FC chest tweak. Not ported: hotkey manager, expanded right-click search and title-as-name.",
+    "isFirstParty": false
+  },
+  {
+    "id": "viwi",
+    "featureName": "VIWI",
+    "pluginName": "VIWI",
+    "originalAuthor": "VeraNala",
+    "repositoryUrl": "https://github.com/VeraNala/VIWI",
+    "reviewedVersion": "0.0.0.62",
+    "reviewedCommit": "b03d6255a560885d98ae03ae1652dbc3f8281f91",
+    "notes": "Vault Tweaks adaptation of VIWI's AutoLogin and Workshoppa with independent switches, a one-time import of VIWI.json, an /azu viwi command instead of /viwi, and suspension while the original VIWI plugin is loaded. AutoLogin omits client restart, region recovery and the quick-launch overlay; Workshoppa omits the Grindstone shop and the experimental leveling mode. ECommons is replaced by Vault services.",
+    "isFirstParty": false
+  },
+  {
+    "id": "vault-diagnostics",
+    "featureName": "Vault Diagnostics",
+    "pluginName": "Azu's Secret Vault",
+    "originalAuthor": "Neofite",
+    "repositoryUrl": null,
+    "reviewedVersion": "1.0.0.0",
+    "reviewedCommit": "initial-workspace-snapshot-2026-12-16",
+    "notes": "First-party module written for this plugin; no external source code was used.",
+    "isFirstParty": true
+  },
+  {
+    "id": "cammy-camera",
+    "featureName": "Cammy Camera",
+    "pluginName": "Cammy",
+    "originalAuthor": "UnknownX7",
+    "repositoryUrl": "https://github.com/UnknownX7/Cammy",
+    "reviewedVersion": "v2.1.1.2",
+    "reviewedCommit": "c9895b2ca7a4d285aa967be46a2963cbaddd7282",
+    "notes": "Complete instance-owned port of Cammy v2.1.1.2 and the required Hypostasis subset (commit c230760c7bbc85a6e37b8477012dcd92ab700dc7), including Free Cam, camera hooks, presets and inline vault settings; the upstream QoL Bar IPC integration is intentionally omitted.",
+    "isFirstParty": false
+  },
+  {
+    "id": "bdth-housing",
+    "featureName": "BDTH Housing Tools",
+    "pluginName": "BDTHPlugin",
+    "originalAuthor": "LeonBlade",
+    "repositoryUrl": "https://github.com/LeonBlade/BDTHPlugin",
+    "reviewedVersion": "1.7.4.2",
+    "reviewedCommit": "0723f057cba2b8be97ed8f8aa9e2a9d6beef676d",
+    "notes": "Instance-owned port of Burning Down the House 1.7.4.2 (housing item position and rotation controls, gizmo, furnishing list, place-anywhere patches and debug window) with original-style floating controls, furnishing list and debug windows, inline vault settings and an /azu bdth command instead of a separate /bdth command.",
+    "isFirstParty": false
+  },
+  {
+    "id": "custom-loading-screens",
+    "featureName": "Custom Loading Screens",
+    "pluginName": "CustomLoadingScreens",
+    "originalAuthor": "Abyeon",
+    "repositoryUrl": "https://github.com/Abyeon/CustomLoadingScreens",
+    "reviewedVersion": "0.0.0.5",
+    "reviewedCommit": "a54e6bc5993f61ab9d13511709cf1e2bca9d4048",
+    "notes": "Instance-owned port of Custom Loading Screens 0.0.0.5 with an isolated image list, inline vault settings, an /azu loadingscreens command instead of /customloadingscreens, VanillaPlus-style trigger-driven loading screen presentation with generation-checked asynchronous texture loading, and conflict suspension for the original plugin, Fancy Loading Screens and VanillaPlus' FancyLoadingScreens feature; FancyLoadingScreens handling adapted from VanillaPlus commit 21debe4769627827f7fd4a85a8f800a321af461b.",
+    "isFirstParty": false
+  },
+  {
+    "id": "dropbox-trade",
+    "featureName": "Dropbox Trading",
+    "pluginName": "Dropbox",
+    "originalAuthor": "kawaii",
+    "repositoryUrl": "https://github.com/kawaii/Dropbox",
+    "reviewedVersion": "1.0.0.6",
+    "reviewedCommit": "012f11da49d3e5b1f31599111e84631819a52940",
+    "notes": "Instance-owned port of Dropbox 1.0.0.6 (automatic trade accept, item trade queue with gil, player trade queue and the native item-offer hook) with isolated module settings, an inline vault UI, an /azu dropbox command instead of /dropbox, its own frame task queue and throttlers instead of ECommons, and suspension instead of a second automation while the original Dropbox plugin is loaded.",
+    "isFirstParty": false
+  },
+  {
+    "id": "enhanced-context-menu",
+    "featureName": "Enhanced Context Menu",
+    "pluginName": "Enhanced Context Menu",
+    "originalAuthor": "exatrines",
+    "repositoryUrl": null,
+    "reviewedVersion": "1.1.2.0",
+    "reviewedCommit": "local-snapshot-2026-12-16",
+    "notes": "Privately maintained Vault adaptation of the Enhanced Context Menu overlay; no upstream tracking.",
+    "isFirstParty": true
+  },
+  {
+    "id": "high-fps-physics",
+    "featureName": "High FPS Physics",
+    "pluginName": "HighFpsPhysicsPlugin",
+    "originalAuthor": "ItsLunaYup",
+    "repositoryUrl": null,
+    "reviewedVersion": "10.0.0.0",
+    "reviewedCommit": "local-snapshot-2026-12-16",
+    "notes": "Privately maintained Vault adaptation of the High FPS Physics fix; no upstream tracking.",
+    "isFirstParty": true
+  },
+  {
+    "id": "ping-display",
+    "featureName": "Ping Display",
+    "pluginName": "PingPlugin",
+    "originalAuthor": "karashiiro",
+    "repositoryUrl": null,
+    "reviewedVersion": "2.11.1.0",
+    "reviewedCommit": "local-snapshot-2026-12-16",
+    "notes": "Privately maintained Vault adaptation of the PingPlugin monitor; no upstream tracking.",
+    "isFirstParty": true
+  },
+  {
+    "id": "no-clippy",
+    "featureName": "NoClippy",
+    "pluginName": "NoClippy",
+    "originalAuthor": "UnknownX7",
+    "repositoryUrl": null,
+    "reviewedVersion": "0.5.0.24",
+    "reviewedCommit": "local-snapshot-2026-12-16",
+    "notes": "Privately maintained Vault adaptation of NoClippy's animation lock compensation; no upstream tracking.",
+    "isFirstParty": true
+  },
+  {
+    "id": "flash",
+    "featureName": "Flash",
+    "pluginName": "Flash",
+    "originalAuthor": "MrReeh",
+    "repositoryUrl": "https://github.com/mr-reeh/flash",
+    "reviewedVersion": "0.4.0.0",
+    "reviewedCommit": "9277a246a938e520d610d2a7fed41e813388ac1d",
+    "notes": "Vault adaptation of Flash 0.4.0.0 (emote/action driven gear changes through Glamourer IPC, captured-state restore, per-slot selection and a debug log) with isolated module settings, an inline vault UI, an /azu flash command instead of /flash, and suspension while the original Flash plugin is loaded. The unused native inventory helper is omitted.",
+    "isFirstParty": false
+  },
+  {
+    "id": "vanilla-plus",
+    "featureName": "VanillaPlus",
+    "pluginName": "VanillaPlus",
+    "originalAuthor": "MidoriKami",
+    "repositoryUrl": "https://github.com/MidoriKami/VanillaPlus",
+    "reviewedVersion": "1.4.6.8",
+    "reviewedCommit": "21debe4769627827f7fd4a85a8f800a321af461b",
+    "notes": "Vault Tweaks adaptation of the enabled VanillaPlus modifications (banner suppression, aetherytes on top, system configuration search bar, player map markers) with independent per-option switches and settings, a one-time import of the original configuration, an /azu vanilla command instead of /vanilla, and suspension while the original VanillaPlus plugin is loaded. The stale DutyLootPreview entry of the installed version has no implementation upstream anymore and is not ported.",
+    "isFirstParty": false
+  },
+  {
+    "id": "simple-tweaks",
+    "featureName": "Simple Tweaks",
+    "pluginName": "SimpleTweaksPlugin",
+    "originalAuthor": "Caraxi",
+    "repositoryUrl": "https://github.com/Caraxi/SimpleTweaksPlugin",
+    "reviewedVersion": "1.15.0.9",
+    "reviewedCommit": "d6a27f1acf7eb0da4a89459fe23960a9ded769fb",
+    "notes": "Vault Tweaks adaptation of the enabled Simple Tweaks options with independent per-option switches and settings, a one-time import of the original per-tweak configuration, an /azu simple command instead of /st, and suspension while the original Simple Tweaks plugin is loaded. The old Stop Crafting Button option is mapped to its upstream successor Improved Crafting Log.",
+    "isFirstParty": false
+  },
+  {
+    "id": "pandoras-box",
+    "featureName": "Pandora's Box",
+    "pluginName": "PandorasBox",
+    "originalAuthor": "Taurenkey, croizat, NightmareXIV",
+    "repositoryUrl": "https://github.com/PunishXIV/PandorasBox",
+    "reviewedVersion": "1.7.0.8",
+    "reviewedCommit": "a4d5970f145df49d5a0599e09ac28a0ef2137c56",
+    "notes": "Vault Tweaks adaptation of the enabled Pandora's Box features with independent per-feature switches and settings, a one-time import of the original configuration, an /azu pandora command instead of /pandora, and suspension while the original Pandora's Box plugin is loaded. ECommons is replaced by instance-owned task queues, throttlers and native helpers.",
+    "isFirstParty": false
+  }
+]
