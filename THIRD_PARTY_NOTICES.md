@@ -111,9 +111,9 @@ Do not edit it manually; update the structured source record and regenerate it.
 * Original plugin: VanillaPlus
 * Original author: MidoriKami
 * Repository: https://github.com/MidoriKami/VanillaPlus
-* Reviewed version: 1.4.6.8
-* Reviewed commit: 21debe4769627827f7fd4a85a8f800a321af461b
-* Adaptation notes: Vault Tweaks adaptation of the enabled VanillaPlus modifications (banner suppression, aetherytes on top, system configuration search bar, player map markers) with independent per-option switches and settings, a one-time import of the original configuration, an /azu vanilla command instead of /vanilla, and suspension while the original VanillaPlus plugin is loaded. The stale DutyLootPreview entry of the installed version has no implementation upstream anymore and is not ported.
+* Reviewed version: 1.4.6.16
+* Reviewed commit: 165c5830cf6b7105919a1ec0fb796583a59a3b42
+* Adaptation notes: Vault Tweaks adaptation of the enabled VanillaPlus modifications (banner suppression, aetherytes on top, system configuration search bar, player map markers, chat window lock button) with independent per-option switches and settings, a one-time import of the original configuration, an /azu vanilla command instead of /vanilla, and suspension while the original VanillaPlus plugin is loaded. The stale DutyLootPreview entry of the installed version has no implementation upstream anymore and is not ported.
 
 ### Simple Tweaks
 

@@ -19,6 +19,7 @@ internal static class VanillaPlusSettingsImporter
         {
             ["SystemConfigSearchBar"] = "ConfigSearchBar",
             ["HideUnwantedBanners"] = "HideUnwantedBanners",
+            ["LockChatButton"] = "LockChatButton",
         };
 
     /// <summary>The modifications this module actually hosts.</summary>
@@ -28,6 +29,7 @@ internal static class VanillaPlusSettingsImporter
         "ShowAetherytesOnTop",
         "SystemConfigSearchBar",
         "ShowPlayersOnMap",
+        "LockChatButton",
     };
 
     public static void ImportOnce(ModuleContext context)

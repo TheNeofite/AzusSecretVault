@@ -34,7 +34,8 @@ internal static class SimpleTweaksCatalog
         yield return new TrackOutfits(context, Feature(settings, "TooltipTweaks@TrackOutfits"));
         yield return new ClickableLinks(context, Feature(settings, "ChatTweaks@ClickableLinks"));
         yield return new StickyChat(context, Feature(settings, "ChatTweaks@StickyChat"));
-        yield return new DisableChatMovement(context, Feature(settings, "ChatTweaks@DisableChatMovement"));
+        // Temporarily left out while the VanillaPlus chat lock button is tested; the tweak is kept.
+        // yield return new DisableChatMovement(context, Feature(settings, "ChatTweaks@DisableChatMovement"));
         yield return new DisableChatAutoscroll(context, Feature(settings, "ChatTweaks@DisableChatAutoscroll"));
         yield return new CustomTimestampFormat(context, Feature(settings, "ChatTweaks@CustomTimestampFormat"));
         yield return new ChatNameColours(context, Feature(settings, "ChatTweaks@ChatNameColours"));

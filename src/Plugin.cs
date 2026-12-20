@@ -173,8 +173,11 @@ public sealed class Plugin : IDalamudPlugin, IDisposable, IModuleManagerHost
                 var registered = _commandManager.AddHandler(command,
                     new CommandInfo((_, _) => VaultUi.Toggle())
                     {
-                        HelpMessage = "Toggle Azu's Secret Vault settings. Commands: /azusvault, /azv, /vault",
-                        ShowInHelp = true,
+                        // Only the primary command is listed; the aliases would repeat the same entry.
+                        HelpMessage = command == ConfigCommands[0]
+                            ? "Toggle Azu's Secret Vault settings. Aliases: /azv, /vault"
+                            : "Toggle Azu's Secret Vault settings.",
+                        ShowInHelp = command == ConfigCommands[0],
                     });
 
                 if (!registered)
@@ -190,7 +193,7 @@ public sealed class Plugin : IDalamudPlugin, IDisposable, IModuleManagerHost
             if (_commandManager.AddHandler("/azu",
                     new CommandInfo((_, arguments) => commandRouter.Execute(arguments))
                     {
-                        HelpMessage = "Manage Azu's Secret Vault modules. Commands: /azu, /azu modules, /azu help",
+                        HelpMessage = "Manage Azu's Secret Vault modules. Use /azu help for commands.",
                         ShowInHelp = true,
                     }))
             {
