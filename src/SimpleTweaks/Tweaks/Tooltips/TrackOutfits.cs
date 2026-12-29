@@ -96,7 +96,22 @@ internal sealed unsafe class TrackOutfits : SimpleTweak
         var returnValue = _itemHoveredHook!.Original(
             agentItemDetail, item, inventoryType, slotId, a5, slotIdInt, hoveredItem);
         if (hoveredItem is not null)
-            _hoveredItem = *hoveredItem;
+        {
+#pragma warning disable CA1031
+            try
+            {
+                _hoveredItem = *hoveredItem;
+            }
+            catch
+            {
+                _hoveredItem = default;
+            }
+#pragma warning restore CA1031
+        }
+        else
+        {
+            _hoveredItem = default;
+        }
         return returnValue;
     }
 
@@ -121,6 +136,9 @@ internal sealed unsafe class TrackOutfits : SimpleTweak
 
     private long IsItemActionUnlockedDetour(UIState* uiState, void* item)
     {
+        if (_hoveredItem.ItemId == 0)
+            return _isItemActionUnlockedHook!.Original(uiState, item);
+
         var baseItem = GetBaseItem(_hoveredItem.ItemId, _hoveredItem.Flags);
         if (GetOutfits(baseItem.ItemId) is { Length: > 0 } outfits)
         {
@@ -142,6 +160,9 @@ internal sealed unsafe class TrackOutfits : SimpleTweak
 
     private void OnGenerateItemTooltip(StringArrayData* stringArrayData)
     {
+        if (_hoveredItem.ItemId == 0)
+            return;
+
         if (_hoveredItem.ItemId >= 2000000)
             return;
 
@@ -186,7 +207,8 @@ internal sealed unsafe class TrackOutfits : SimpleTweak
 
     private List<OwnedOutfit> GetOwnedOutfits()
     {
-        var cacheTime = AgentMiragePrismPrismBox.Instance()->IsAgentActive() ? 1 : 30;
+        var agentMirage = AgentMiragePrismPrismBox.Instance();
+        var cacheTime = agentMirage is not null && agentMirage->IsAgentActive() ? 1 : 30;
         if (DateTime.Now - _ownedOutfitsLastUpdate < TimeSpan.FromSeconds(cacheTime))
             return _ownedOutfits;
 
@@ -200,6 +222,9 @@ internal sealed unsafe class TrackOutfits : SimpleTweak
         var unlockBits = agent->GlamourDresserItemSetUnlockBits;
         var mirageManager = MirageManager.Instance();
         var setSheet = Context.DataManager.GetExcelSheet<MirageStoreSetItem>();
+
+        if (itemIds.Length == 0 || unlockBits.Length == 0)
+            return _ownedOutfits = result;
 
         for (ushort i = 0; i < itemIds.Length && i < unlockBits.Length; i++)
         {
