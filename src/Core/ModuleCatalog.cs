@@ -293,5 +293,18 @@ public static class ModuleCatalog
         yield return new ModuleRegistration(
             diagnosticsMetadata,
             () => new VaultDiagnosticsModule(diagnosticsMetadata));
+
+        var thirdPartyPluginsSource = ModuleSourceCatalog.GetRequired(sources, "third-party-plugins");
+        var thirdPartyPluginsMetadata = new ModuleMetadata(
+            Id: "third-party-plugins",
+            DisplayName: thirdPartyPluginsSource.FeatureName,
+            Description: "A first-party read-only module that lists installed third-party plugins in an installer-like table.",
+            Source: thirdPartyPluginsSource.ToModuleSource(),
+            DefaultEnabled: false,
+            Category: "Vault");
+
+        yield return new ModuleRegistration(
+            thirdPartyPluginsMetadata,
+            () => new ThirdPartyPluginsModule(thirdPartyPluginsMetadata));
     }
 }

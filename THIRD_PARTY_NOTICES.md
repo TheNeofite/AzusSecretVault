@@ -185,6 +185,14 @@ Do not edit it manually; update the structured source record and regenerate it.
 * Reviewed version: 0.5.0.24
 * Reviewed commit: local-snapshot-2026-12-16
 
+* Module id: third-party-plugins
+* Feature name: Third-Party Plugins
+* Original plugin: Azu's Secret Vault
+* Original author: Neofite
+* Repository: this source tree (public repository URL pending)
+* Reviewed version: 1.0.0.0
+* Reviewed commit: first-party-2026-12-31
+
 * Vault core and settings UI: Neofite.
 
 The UI foundation in `Theme.cs`, `Widgets.cs` and parts of `VaultUi.cs` was

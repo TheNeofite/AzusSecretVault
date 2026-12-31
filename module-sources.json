@@ -207,5 +207,16 @@
     "reviewedCommit": "a4d5970f145df49d5a0599e09ac28a0ef2137c56",
     "notes": "Vault Tweaks adaptation of the enabled Pandora's Box features with independent per-feature switches and settings, a one-time import of the original configuration, an /azu pandora command instead of /pandora, and suspension while the original Pandora's Box plugin is loaded. ECommons is replaced by instance-owned task queues, throttlers and native helpers.",
     "isFirstParty": false
+  },
+  {
+    "id": "third-party-plugins",
+    "featureName": "Third-Party Plugins",
+    "pluginName": "Azu's Secret Vault",
+    "originalAuthor": "Neofite",
+    "repositoryUrl": null,
+    "reviewedVersion": "1.0.0.0",
+    "reviewedCommit": "first-party-2026-12-31",
+    "notes": "First-party read-only module that lists installed third-party plugins in an installer-like table.",
+    "isFirstParty": true
   }
 ]
